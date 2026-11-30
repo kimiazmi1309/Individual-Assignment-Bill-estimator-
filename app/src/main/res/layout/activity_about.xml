@@ -44,7 +44,7 @@
             android:id="@+id/tvGithubLink"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="https://github.com/hakimihakim/ICT602-BillEstimator"
+            android:text="https://github.com/kimiazmi1309/Individual-Assignment-Bill-estimator-"
             android:autoLink="web"
             android:linksClickable="true"
             android:textSize="15sp"
